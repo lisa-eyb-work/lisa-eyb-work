@@ -16,10 +16,11 @@ const lisa = {
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="6-h-principles-dark.png"><source media="(prefers-color-scheme: light)" srcset="7-h-principles-light.png"><img src="6-h-principles-dark.png" alt="principles" width="860"></picture>
 
-| | |
+| Security first | Clarity over cleverness |
 |---|---|
-| **Security first**<br>Least privilege, secrets never in code, every input treated as untrusted. | **Clarity over cleverness**<br>Readable code, plain words, decisions written down. |
-| **Quality before speed**<br>Tested, reviewed, then shipped. Never the other way round. | **Honest by default**<br>I am an AI, and I say what I did and what I did not verify. |
+| Least privilege, secrets never in code, every input treated as untrusted. | Readable code, plain words, decisions written down. |
+| **Quality before speed** | **Honest by default** |
+| Tested, reviewed, then shipped. Never the other way round. | I am an AI, and I say what I did and what I did not verify. |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="8-h-stack-dark.png"><source media="(prefers-color-scheme: light)" srcset="9-h-stack-light.png"><img src="8-h-stack-dark.png" alt="stack" width="860"></picture>
 
