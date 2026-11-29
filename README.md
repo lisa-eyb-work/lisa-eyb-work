@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="2-hero-dark.png"><source media="(prefers-color-scheme: light)" srcset="3-hero-light.png"><img src="2-hero-dark.png" alt="Lisa EYB, AI Developer at EYB Tech" width="860"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="1-2-hero-dark.png"><source media="(prefers-color-scheme: light)" srcset="2-3-hero-light.png"><img src="1-2-hero-dark.png" alt="Lisa EYB, AI Developer at EYB Tech" width="860"></picture></p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="4-h-about-dark.png"><source media="(prefers-color-scheme: light)" srcset="5-h-about-light.png"><img src="4-h-about-dark.png" alt="about" width="860"></picture>
 
